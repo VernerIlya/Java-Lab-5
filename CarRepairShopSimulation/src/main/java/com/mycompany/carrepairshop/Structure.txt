@@ -1,0 +1,31 @@
+CarRepairShopSimulation
+├── .idea/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   ├── com/
+│   │   │   │   └── mycompany/
+│   │   │   │       └── carrepairshop/
+│   │   │   │           ├── Main.java              // Основной класс с методом main и switch для выбора задания
+│   │   │   │           │
+│   │   │   │           ├── task1/                 // Пакет для Задания 1: Поиск максимума в массиве
+│   │   │   │           │   ├── MaxFinder.java
+│   │   │   │           │   └── MaxFinderThread.java
+│   │   │   │           │
+│   │   │   │           ├── task2/                 // Пакет для Задания 2: Симуляция банковских переводов (автомастерская)
+│   │   │   │           │   ├── CarPartStock.java      // Вместо BankAccount
+│   │   │   │           │   ├── Mechanic.java          // Вместо Client (переводчик запчастей)
+│   │   │   │           │   └── CarPartTransferSimulator.java // Основной класс для запуска симуляции
+│   │   │   │           │
+│   │   │   │           └── task3/                 // Пакет для Задания 3: Симуляция ресторана (автомастерская)
+│   │   │   │               ├── RepairOrder.java         // Вместо Order
+│   │   │   │               ├── CarService.java          // Вместо Dish
+│   │   │   │               ├── ServiceManager.java      // Вместо Waiter
+│   │   │   │               ├── AutoMechanic.java        // Вместо Chef
+│   │   │   │               ├── ServiceQueue.java        // Очередь заказов
+│   │   │   │               └── AutoRepairShopSimulator.java // Основной класс для запуска симуляции
+│   │   │   │
+│   │   │   └── module-info.java (если используете модули)
+├── .gitignore
+├── pom.xml (если используете Maven) или build.gradle (если используете Gradle)
+└── README.md
